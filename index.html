@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login e Cadastro</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    
+        <div class="container">
+            <h1>Login</h1>
+            
+            <form id="loginForm" class="form-acesso">
+                <h2>Login</h2>
+    
+                <div class="input-group">
+                    <label for="login-username">Usuário:</label>
+                    <input type="text" id="login-username" required>
+                </div>
+    
+                <div class="input-group">
+                    <label for="login-password">Senha:</label>
+                    <input type="password" id="login-password" required>
+                </div>
+    
+                <button type="submit" id="btnLogin">Entrar</button>
+    
+                <p id="mensagem-login" class="mensagem"></p>
+    
+                <p class="link-cadastro">
+                    Ainda não tem conta? 
+                    <a href="#" id="link-mudar-cadastro">Cadastre-se aqui</a>
+                </p>
+            </form>
+    
+            <form id="cadastroForm" class="form-acesso hidden">
+                <h2>Cadastro</h2>
+    
+                <div class="input-group">
+                    <label for="cadastro-username">Novo Usuário:</label>
+                    <input type="text" id="cadastro-username" required>
+                </div>
+    
+                <div class="input-group">
+                    <label for="cadastro-password">Nova Senha:</label>
+                    <input type="password" id="cadastro-password" required>
+                </div>
+    
+                <button type="submit" id="btnCadastro">Cadastrar</button>
+    
+                <p id="mensagem-cadastro" class="mensagem"></p>
+    
+                <p class="link-cadastro">
+                    Já tem conta? 
+                    <a href="#" id="link-mudar-login">Fazer Login</a>
+                </p>
+            </form>
+        </div>
+        
+        <script src="script.js"></script>
+    </body>
+    </html>
+
+
+
+
+
+   
+</body>
+</html>
